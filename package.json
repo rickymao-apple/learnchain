@@ -1,0 +1,29 @@
+{
+  "name": "@local/learnchain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Learn anything as a chain: research a concept, build a clickable learning path, teach it chapter by chapter, and keep every question as a side branch.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "host",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
